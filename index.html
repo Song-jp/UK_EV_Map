@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK EV Penetration Heatmap</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sidebar">
+        <h2>UK EV Data Heatmap</h2>
+
+        <div class="control-group">
+            <label for="yearSelect">Select Year:</label>
+            <select id="yearSelect">
+                </select>
+        </div>
+
+        <div class="control-group">
+            <label for="levelSelect">Geographic Level:</label>
+            <select id="levelSelect">
+                <option value="lad">Local Authority Districts (LAD)</option>
+                <option value="region">Regional </option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <button id="selectAllBtn">Select All</button>
+            <button id="clearBtn">Clear Selection</button>
+        </div>
+
+        <div id="infoPanel">
+            <h3>Region Details</h3>
+            <ul id="selectedList">
+                <li class="empty-tip">Click on the map to view data...</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
